@@ -7,7 +7,6 @@ import {
   Scale,
   Sprout,
 } from 'lucide-react';
-import { DataSourceBadge } from '@/components/DataSourceBadge';
 import { TaxonomyExplorer } from '@/components/TaxonomyExplorer';
 import { getBotanicalSpecies } from '@/lib/data-service';
 
@@ -43,7 +42,7 @@ const QUICK_MODULES = [
 ];
 
 export default async function HomePage() {
-  const { data: species, source } = await getBotanicalSpecies();
+  const { data: species } = await getBotanicalSpecies();
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
@@ -54,7 +53,6 @@ export default async function HomePage() {
             <Leaf className="h-3.5 w-3.5" />
             Botanical &amp; Clinical Monograph
           </span>
-          <DataSourceBadge source={source} />
         </div>
 
         <h1 className="mt-5 max-w-3xl font-serif text-3xl leading-tight font-semibold tracking-tight text-[#221A16] sm:text-5xl dark:text-[#FAF7F2]">
