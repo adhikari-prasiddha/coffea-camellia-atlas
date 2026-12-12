@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Fraunces, JetBrains_Mono, Plus_Jakarta_Sans } from 'next/font/google';
 import type { ReactNode } from 'react';
+import { GoogleAnalytics } from '@/components/GoogleAnalytics';
 import { Navbar } from '@/components/Navbar';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import './globals.css';
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       className={`${fraunces.variable} ${jakarta.variable} ${jetbrains.variable}`}
     >
       <body className="min-h-screen antialiased selection:bg-[#C86D3B]/20 selection:text-[#A65529] dark:selection:text-[#F4B08A]">
+        <GoogleAnalytics />
         <ThemeProvider>
           <div className="flex min-h-screen flex-col">
             <Navbar />
