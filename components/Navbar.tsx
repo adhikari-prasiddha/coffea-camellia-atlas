@@ -5,8 +5,8 @@ import { usePathname } from 'next/navigation';
 import { useState } from 'react';
 import {
   Compass,
-  FlaskConical,
   HeartPulse,
+  Home,
   Leaf,
   Menu,
   Moon,
@@ -49,11 +49,13 @@ export function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <Link
           href="/"
+          aria-label="Go to homepage"
+          title="Home"
           className="group flex items-center gap-3 focus:outline-none"
           onClick={() => setMobileOpen(false)}
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#C86D3B]/30 bg-[#C86D3B]/12 text-[#C86D3B] transition-transform group-hover:scale-105 dark:border-[#C86D3B]/40 dark:bg-[#C86D3B]/15">
-            <FlaskConical className="h-5 w-5" />
+          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#C86D3B] text-white shadow-xs transition-transform group-hover:scale-105 group-hover:bg-[#A65529]">
+            <Home className="h-5 w-5" />
           </span>
           <div className="leading-tight">
             <span className="block font-serif text-base font-semibold tracking-tight text-[#221A16] sm:text-lg dark:text-[#FAF7F2]">

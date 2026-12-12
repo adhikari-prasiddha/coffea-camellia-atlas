@@ -47,9 +47,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                   <p className="font-serif font-semibold text-[#221A16] dark:text-[#FAF7F2]">
                     Coffea &amp; Camellia Botanical Apothecary
                   </p>
-                  <p className="text-xs">
-                    Zero-budget open-source atlas powered by Next.js, Supabase, Leaflet + OpenStreetMap, and EFSA/FDA reference thresholds.
-                  </p>
                 </div>
                 <p className="text-xs">
                   Educational &amp; culinary reference only — not individualized medical diagnosis.
