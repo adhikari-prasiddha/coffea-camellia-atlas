@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-parchment: #faf7f2;
+  --color-parchment-muted: #f2ece1;
+  --color-espresso: #1c1512;
+  --color-espresso-card: #261d19;
+  --color-espresso-border: #3a2d27;
+  --color-terracotta: #c86d3b;
+  --color-terracotta-dark: #a65529;
+  --color-sage: #3b6e52;
+  --color-sage-light: #4f8c6a;
+  --color-ink: #221a16;
+  --color-ink-muted: #5e5049;
+
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #faf7f2;
+    color: #221a16;
+    font-family: var(--font-sans);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .dark body {
+    background-color: #1c1512;
+    color: #f4eee6;
+  }
+}
+
+/* Custom Leaflet container polish for editorial apothecary theme */
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 10;
+  background-color: #e9e4da;
+}
+
+.dark .leaflet-container {
+  background-color: #221a16;
+}
+
+.dark .leaflet-tile-pane {
+  filter: brightness(0.86) contrast(1.06) saturate(0.85);
+}
+
+.apothecary-marker {
+  background: transparent;
+  border: none;
+}
